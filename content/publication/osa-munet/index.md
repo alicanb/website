@@ -23,7 +23,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["0"]
+publication_types: ["article"]
 
 # Publication name and optional abbreviated version.
 publication: "In *Biophotonics Congress: Biomedical Optics Congress 2018 (Microscopy/Translational/Brain/OTS)*"
@@ -48,15 +48,6 @@ selected: false
 tags: ["RCM"]
 
 # Links (optional).
-url_pdf: "https://www.osapublishing.org/viewmedia.cfm?uri=Microscopy-2018-MTh2A.1&seq=0"
-url_preprint: "https://arxiv.org/abs/1802.02213v1"
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -73,5 +64,9 @@ highlight: true
 header:
   image: "banners/munet.png"
   caption: ""
-
+links:
+- type: pdf
+  url: "https://www.osapublishing.org/viewmedia.cfm?uri=Microscopy-2018-MTh2A.1&seq=0"
+- type: preprint
+  url: "https://arxiv.org/abs/1802.02213v1"
 ---

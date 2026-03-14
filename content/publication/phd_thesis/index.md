@@ -16,7 +16,7 @@ doi: ""
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
 # 3 = Preprint / Working Paper; 4 = Report; 5 = Book; 6 = Book section;
 # 7 = Thesis; 8 = Patent
-publication_types: ["7"]
+publication_types: ["thesis"]
 
 # Publication name and optional abbreviated publication name.
 publication: Ph.D. Thesis
@@ -48,15 +48,11 @@ featured: false
 links:
 - name: ProQuest
   url: 'https://search.proquest.com/openview/090e2163a36b083759928c078a09f3df/'
+- type: pdf
+  url: "https://drive.google.com/file/d/1dA7atgh6_jvU3SOOZkHSZzbCqQhCYWdD/view?usp=sharing"
+- type: slides
+  url: "https://drive.google.com/file/d/13qKIHXmiZG2vTk3VEmaC2bgAEjOIuaSY/view?usp=sharing"
 
-url_pdf: https://drive.google.com/file/d/1dA7atgh6_jvU3SOOZkHSZzbCqQhCYWdD/view?usp=sharing
-url_code: ''
-url_dataset: ''
-url_poster: ''
-url_project: ''
-url_slides: 'https://drive.google.com/file/d/13qKIHXmiZG2vTk3VEmaC2bgAEjOIuaSY/view?usp=sharing'
-url_source: ''
-url_video: ''
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder. 
@@ -79,14 +75,3 @@ projects: []
 #   Otherwise, set `slides: ""`.
 slides: ""
 ---
-<!-- 
-{{% callout note %}}
-Click the *Cite* button above to demo the feature to enable visitors to import publication metadata into their reference management software.
-{{% /callout %}}
-
-{{% callout note %}}
-Create your slides in Markdown - click the *Slides* button to check out the example.
-{{% /callout %}} 
-
-Supplementary notes can be added here, including [code, math, and images](https://wowchemy.com/docs/writing-markdown-latex/).
--->

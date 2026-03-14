@@ -1,0 +1,44 @@
+schema: hugoblox/author/v1
+slug: admin
+is_owner: true
+
+name:
+  display: Alican Bozkurt
+  given: Alican
+  family: Bozkurt
+
+role: AI Scientist
+
+bio: |
+  I am an AI Scientist at [Paige AI](https://paige.ai/). I did my Ph.D. with [Jennifer Dy](http://www.ece.neu.edu/people/dy-jennifer), [Dana Brooks](http://www.ece.neu.edu/people/brooks-dana), and [Jan-Willem van de Meent](http://www.ccs.neu.edu/home/jwvdm/) at Northeastern University. My main research interests are machine learning with emphasis on probabilistic programming, deep neural networks, and their applications in biomedical image processing. I am one of the developers of [Probabilistic Torch](https://github.com/probtorch/probtorch), a library for deep generative models that extends PyTorch. I am also one of the maintainers of the PyTorch distributions module.
+
+affiliations:
+  - name: Paige AI
+    url: https://paige.ai/
+
+links:
+  - icon: at-symbol
+    url: mailto:alican@ece.neu.edu
+    label: Email
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=HadTR2kAAAAJ
+    label: Google Scholar
+  - icon: brands/github
+    url: https://github.com/alicanb
+    label: GitHub
+
+interests:
+  - Probabilistic Programming
+  - Deep Learning
+  - Biomedical Image Processing
+
+education:
+  - degree: PhD in Machine Learning
+    institution: Northeastern University
+    year: 2020
+  - degree: MSc in Image Processing
+    institution: Bilkent University
+    year: 2013
+  - degree: BSc in Electrical and Electronics Engineering
+    institution: Bilkent University
+    year: 2011

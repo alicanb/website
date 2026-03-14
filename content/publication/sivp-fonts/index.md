@@ -19,7 +19,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["2"]
+publication_types: ["article-journal"]
 
 # Publication name and optional abbreviated version.
 publication: "In *Signal, Image and Video Processing (SIVP)*"
@@ -44,15 +44,6 @@ selected: false
 tags: []
 
 # Links (optional).
-url_pdf: "http://link.springer.com/article/10.1007/s11760-015-0795-z"
-url_preprint: ""
-url_code: ""
-url_dataset: "https://github.com/alicanb/fonts"
-url_project: ""
-url_slides: "http://www.slideshare.net/alicanb/classification-of-fonts-and-calligraphy-styles-based-on-complex-wavelet-transform"
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -68,6 +59,12 @@ highlight: true
 # Place your image in the `static/img/` folder and reference its filename below, e.g. `image: "example.jpg"`.
 #[image]
 #caption: "Example classification of a document"
-
+links:
+- type: pdf
+  url: "http://link.springer.com/article/10.1007/s11760-015-0795-z"
+- type: slides
+  url: "http://www.slideshare.net/alicanb/classification-of-fonts-and-calligraphy-styles-based-on-complex-wavelet-transform"
+- type: dataset
+  url: "https://github.com/alicanb/fonts"
 ---
 ![Example classification of a document](fonts.png "Example classification of a document")

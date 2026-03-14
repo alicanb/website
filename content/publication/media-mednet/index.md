@@ -30,7 +30,7 @@ author_notes:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["2"]
+publication_types: ["article-journal"]
 
 # Publication name and optional abbreviated version.
 publication: In *Medical Image Analysis*
@@ -53,15 +53,6 @@ featured: true
 tags: ["RCM"]
 
 # Links (optional).
-url_pdf: "https://www.sciencedirect.com/science/article/pii/S136184152030205X"
-url_preprint: "https://arxiv.org/abs/2001.01005"
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -85,4 +76,9 @@ image:
 
 #[header]
 #  image: "banners/vae.png"
+links:
+- type: pdf
+  url: "https://www.sciencedirect.com/science/article/pii/S136184152030205X"
+- type: preprint
+  url: "https://arxiv.org/abs/2001.01005"
 ---

@@ -20,7 +20,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["1"]
+publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated version.
 publication: "In *22nd Signal Processing and Communications Applications Conference (SIU)*, 2014 IEEE, Trabzon, Turkey, 2014, pp. 1638-1641."
@@ -45,15 +45,6 @@ selected: false
 tags: []
 
 # Links (optional).
-url_pdf: ""
-url_preprint: "https://arxiv.org/abs/1402.5818"
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -70,5 +61,7 @@ highlight: true
 header:
   image: "banners/deconv.png"
   caption: ""
-
+links:
+- type: preprint
+  url: "https://arxiv.org/abs/1402.5818"
 ---

@@ -22,7 +22,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["0"]
+publication_types: ["article"]
 
 # Publication name and optional abbreviated version.
 publication: "In Frontier of AI-Assisted Care (FAC) Scientific Symposium"
@@ -45,15 +45,6 @@ featured: false
 tags: ["RCM"]
 
 # Links (optional).
-url_pdf: "https://drive.google.com/open?id=1QkblASHwiMzxAaCNiecuuJVB427dejFk"
-url_preprint: ""
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: "https://drive.google.com/open?id=15Q3T20RnVNoeYyvltgxXCbsR_gqPLKF0"
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -74,6 +65,9 @@ image:
   # Focal point (optional)
   # Options: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight
   focal_point: "Center"
-
-
+links:
+- type: pdf
+  url: "https://drive.google.com/open?id=1QkblASHwiMzxAaCNiecuuJVB427dejFk"
+- type: poster
+  url: "https://drive.google.com/open?id=15Q3T20RnVNoeYyvltgxXCbsR_gqPLKF0"
 ---

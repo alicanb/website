@@ -22,7 +22,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["2"]
+publication_types: ["article-journal"]
 
 # Publication name and optional abbreviated version.
 publication: "In *Skin Res Technol*, 23: 176–185. doi:10.1111/srt.12316"
@@ -47,15 +47,6 @@ selected: false
 tags: ["RCM"]
 
 # Links (optional).
-url_pdf: "http://onlinelibrary.wiley.com/doi/10.1111/srt.12316/full"
-url_preprint: ""
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -72,6 +63,8 @@ highlight: true
 header:
   image: "banners/sc.png"
   caption: "3D reconstruction of stratum corneum"
-
+links:
+- type: pdf
+  url: "http://onlinelibrary.wiley.com/doi/10.1111/srt.12316/full"
 ---
 

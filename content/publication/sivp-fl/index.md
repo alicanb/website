@@ -19,7 +19,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["2"]
+publication_types: ["article-journal"]
 
 # Publication name and optional abbreviated version.
 publication: "In *Signal, Image and Video Processing (SIVP)*"
@@ -44,15 +44,6 @@ selected: false
 tags: []
 
 # Links (optional).
-url_pdf: "http://link.springer.com/article/10.1007/s11760-014-0681-0"
-url_preprint: ""
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: "http://www.slideshare.net/alicanb/multi-scale-directional-filtering-based-method-for-follicular-lymphoma-grading"
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -69,6 +60,10 @@ highlight: true
 header:
   image: "banners/fl.png"
   caption: ""
-
+links:
+- type: pdf
+  url: "http://link.springer.com/article/10.1007/s11760-014-0681-0"
+- type: slides
+  url: "http://www.slideshare.net/alicanb/multi-scale-directional-filtering-based-method-for-follicular-lymphoma-grading"
 ---
 

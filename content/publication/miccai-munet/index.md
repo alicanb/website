@@ -23,7 +23,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["1"]
+publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated version.
 publication: "In *21. International Conference On Medical Image Computing and Computer Assisted Intervention*"
@@ -42,15 +42,6 @@ featured: false
 # projects: []
 
 # Links (optional).
-url_pdf: "https://link.springer.com/chapter/10.1007/978-3-030-00934-2_33"
-url_preprint: "https://arxiv.org/abs/1802.02213v2"
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: "https://drive.google.com/open?id=1wtbiFOOqYRFFNjmbhDcKh8D-qvgYqZ0I"
-url_source: ""
 
 # Tags (optional).
 #   Set `tags: []` for no tags, or use the form `tags: ["A Tag", "Another Tag"]` for one or more tags.
@@ -78,5 +69,11 @@ image:
 
 #header:
 #  image: "banners/munet.png"
-
+links:
+- type: pdf
+  url: "https://link.springer.com/chapter/10.1007/978-3-030-00934-2_33"
+- type: poster
+  url: "https://drive.google.com/open?id=1wtbiFOOqYRFFNjmbhDcKh8D-qvgYqZ0I"
+- type: preprint
+  url: "https://arxiv.org/abs/1802.02213v2"
 ---

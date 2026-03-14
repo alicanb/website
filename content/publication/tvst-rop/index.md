@@ -28,7 +28,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["2"]
+publication_types: ["article-journal"]
 
 # Publication name and optional abbreviated version.
 publication: "Translational Vision Science & Technology November 2015, Vol.4, 5. doi:10.1167/tvst.4.6.5"
@@ -58,15 +58,6 @@ selected: false
 # projects: []
 
 # Links (optional).
-url_pdf: "http://tvst.arvojournals.org/article.aspx?articleid=2474056"
-url_preprint: ""
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -87,5 +78,7 @@ highlight: true
 header:
   image: "banners/rop.png"
   caption: ""
-
+links:
+- type: pdf
+  url: "http://tvst.arvojournals.org/article.aspx?articleid=2474056"
 ---

@@ -23,7 +23,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["2"]
+publication_types: ["article-journal"]
 
 # Publication name and optional abbreviated version.
 publication: "In *Journal of Investigative Dermatology*"
@@ -48,15 +48,6 @@ selected: false
 tags: ["RCM"]
 
 # Links (optional).
-url_pdf: "https://www.jidonline.org/article/S0022-202X(19)33477-3/fulltext"
-url_preprint: ""
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -73,5 +64,7 @@ highlight: true
 #[header]
 #image: ""
 #caption: ""
-
+links:
+- type: pdf
+  url: "https://www.jidonline.org/article/S0022-202X(19)33477-3/fulltext"
 ---

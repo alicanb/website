@@ -22,7 +22,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["1"]
+publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated version.
 publication: "In *Critiquing and Correcting Trends in Machine Learning Workshop at NIPS 2018*"
@@ -45,15 +45,6 @@ featured: false
 tags: ["VAE"]
 
 # Links (optional).
-url_pdf: "https://www.dropbox.com/s/747hie5k8dumkyo/CRACT_2018_paper_40.pdf?dl=0"
-url_preprint: "https://arxiv.org/abs/1812.09624"
-url_code: "https://github.com/alicanb/vae_novel_examples"
-url_dataset: ""
-url_project: ""
-url_slides: "https://drive.google.com/file/d/1q6bKMJvJAhcw5kgJkuJlPwL5Oi-aCYGL/view?usp=sharing"
-url_video: ""
-url_poster: "https://drive.google.com/file/d/17qkx5Lh9bp6MGNtZcvXM32rmGGJjrOK-/view?usp=sharing"
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -77,4 +68,15 @@ image:
 
 #[header]
 #  image: "banners/vae.png"
+links:
+- type: pdf
+  url: "https://www.dropbox.com/s/747hie5k8dumkyo/CRACT_2018_paper_40.pdf?dl=0"
+- type: slides
+  url: "https://drive.google.com/file/d/1q6bKMJvJAhcw5kgJkuJlPwL5Oi-aCYGL/view?usp=sharing"
+- type: poster
+  url: "https://drive.google.com/file/d/17qkx5Lh9bp6MGNtZcvXM32rmGGJjrOK-/view?usp=sharing"
+- type: code
+  url: "https://github.com/alicanb/vae_novel_examples"
+- type: preprint
+  url: "https://arxiv.org/abs/1812.09624"
 ---

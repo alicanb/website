@@ -25,7 +25,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["2"]
+publication_types: ["article-journal"]
 
 # Publication name and optional abbreviated version.
 publication: "In *JAMA Opthalmology*"
@@ -62,15 +62,6 @@ selected: false
 tags: ["ROP"]
 
 # Links (optional).
-url_pdf: "http://jamanetwork.com/journals/jamaophthalmology/fullarticle/2512091"
-url_preprint: ""
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -87,5 +78,7 @@ highlight: true
 #[header]
 #image: "headers/bubbles-wide.jpg"
 #caption: "My caption :smile:"
-
+links:
+- type: pdf
+  url: "http://jamanetwork.com/journals/jamaophthalmology/fullarticle/2512091"
 ---

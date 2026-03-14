@@ -24,7 +24,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["1"]
+publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated version.
 publication: "In *The IEEE Conference on Computer Vision and Pattern Recognition (CVPR) Workshops*"
@@ -49,15 +49,6 @@ selected: false
 tags: ["RCM"]
 
 # Links (optional).
-url_pdf: "http://openaccess.thecvf.com/content_cvpr_2017_workshops/w8/html/Bozkurt_Delineation_of_Skin_CVPR_2017_paper.html"
-url_preprint: ""
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: "https://www.slideshare.net/secret/177naL6wOJEMc6"
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -74,5 +65,9 @@ highlight: true
 header:
   image: "banners/dej.gif"
   caption: "(Left) Full sequence RCN (Right) Classification of a stack"
-
+links:
+- type: pdf
+  url: "http://openaccess.thecvf.com/content_cvpr_2017_workshops/w8/html/Bozkurt_Delineation_of_Skin_CVPR_2017_paper.html"
+- type: slides
+  url: "https://www.slideshare.net/secret/177naL6wOJEMc6"
 ---

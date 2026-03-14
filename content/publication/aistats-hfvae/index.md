@@ -22,7 +22,7 @@ publishDate: ""
 # Legend: 0 = Uncategorized; 1 = Conference paper; 2 = Journal article;
 # 3 = Preprint / Working Paper; 4 = Report; 5 = Book; 6 = Book section;
 # 7 = Thesis; 8 = Patent
-publication_types: ["1"]
+publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
 publication: "In Proceedings of the 22nd International Conference on Artificial Intelligence and Statistics 2019, Naha, Okinawa, Japan. PMLR: Volume 89"
@@ -43,14 +43,10 @@ links:
   url: https://arxiv.org/abs/1804.02086
 - name: Supplementary
   url: http://proceedings.mlr.press/v89/esmaeili19a/esmaeili19a-supp.pdf
-url_pdf: http://proceedings.mlr.press/v89/esmaeili19a/esmaeili19a.pdf
-url_code: ''
-url_dataset: ''
-url_poster: https://drive.google.com/open?id=1dUnnsH9r5J17aGKLq-VSU7uzG45IwiOI
-url_project: ''
-url_slides: ''
-url_source: ''
-url_video: ''
+- type: pdf
+  url: "http://proceedings.mlr.press/v89/esmaeili19a/esmaeili19a.pdf"
+- type: poster
+  url: "https://drive.google.com/open?id=1dUnnsH9r5J17aGKLq-VSU7uzG45IwiOI"
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder. 

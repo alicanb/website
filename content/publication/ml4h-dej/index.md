@@ -24,7 +24,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["1"]
+publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated version.
 publication: "In *Machine learning for Health (ML4H) Workshop at NIPS 2017*"
@@ -49,15 +49,6 @@ selected: false
 tags: ["RCM"]
 
 # Links (optional).
-url_pdf: ""
-url_preprint: "https://arxiv.org/abs/1712.00192"
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: "https://drive.google.com/open?id=18BbzDk-OoXmqUCqPnqF2xAWJqeF_KOdO"
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -74,5 +65,9 @@ highlight: true
 header:
   image: "banners/dej-attention.png"
   caption: "(Left to right) Maps for Global attention, Toeplitz Attention (D=7), Toeplitz Attention (D=1), Toeplitz Attention (D=0)"
-
+links:
+- type: poster
+  url: "https://drive.google.com/open?id=18BbzDk-OoXmqUCqPnqF2xAWJqeF_KOdO"
+- type: preprint
+  url: "https://arxiv.org/abs/1712.00192"
 ---

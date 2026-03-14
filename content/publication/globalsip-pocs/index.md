@@ -24,7 +24,7 @@ authors:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["1"]
+publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated version.
 publication: "In *Global Conference on Signal and Information Processing (GlobalSIP)*, 2013 IEEE, Austin, TX, 2013, pp. 623-623."
@@ -49,15 +49,6 @@ selected: false
 tags: []
 
 # Links (optional).
-url_pdf: ""
-url_preprint: "https://arxiv.org/abs/1306.2516"
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -82,4 +73,7 @@ image:
 #header:
 #  image: "banners/pocs.png"
 #  caption: "Optimization steps"
+links:
+- type: preprint
+  url: "https://arxiv.org/abs/1306.2516"
 ---

@@ -26,7 +26,7 @@ author_notes:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["1"]
+publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated version.
 publication: In *Proceedings of The 24th International Conference on Artificial Intelligence and Statistics, PMLR 130:3880-3888, 2021.*
@@ -49,15 +49,6 @@ featured: true
 tags: ['VAE']
 
 # Links (optional).
-url_pdf: "http://proceedings.mlr.press/v130/bozkurt21a.html"
-url_preprint: "https://arxiv.org/abs/1911.04594"
-url_code: ""
-url_dataset: "https://github.com/neu-pml/tetrominoes"
-url_project: ""
-url_slides: ""
-url_video: ""
-url_poster: "https://drive.google.com/file/d/1EOlT5em5PyjCqJY45dnEfJwBaDSL8JvD/view?usp=sharing"
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -78,5 +69,13 @@ image:
   # Focal point (optional)
   # Options: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight
   focal_point: "Top"
-
+links:
+- type: pdf
+  url: "http://proceedings.mlr.press/v130/bozkurt21a.html"
+- type: poster
+  url: "https://drive.google.com/file/d/1EOlT5em5PyjCqJY45dnEfJwBaDSL8JvD/view?usp=sharing"
+- type: dataset
+  url: "https://github.com/neu-pml/tetrominoes"
+- type: preprint
+  url: "https://arxiv.org/abs/1911.04594"
 ---

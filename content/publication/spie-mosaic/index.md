@@ -28,7 +28,7 @@ author_notes:
 # 6: Book section
 # 7: Thesis
 # 8: Patent
-publication_types: ["0"]
+publication_types: ["article"]
 
 # Publication name and optional abbreviated version.
 publication: "In *SPIE Photonics West BioS 2017*"
@@ -53,15 +53,6 @@ selected: false
 tags: []
 
 # Links (optional).
-url_pdf: ""
-url_preprint: ""
-url_code: ""
-url_dataset: ""
-url_project: ""
-url_slides: "https://www.slideshare.net/secret/g03HFlMVoqL63J"
-url_video: ""
-url_poster: ""
-url_source: ""
 
 # Custom links (optional).
 #   Uncomment line below to enable. For multiple links, use the form `[{...}, {...}, {...}]`.
@@ -78,5 +69,7 @@ highlight: true
 header:
   image: "banners/mosaic.png"
   caption: "Segmentations for 3 RCM mosaics"
-
+links:
+- type: slides
+  url: "https://www.slideshare.net/secret/g03HFlMVoqL63J"
 ---
